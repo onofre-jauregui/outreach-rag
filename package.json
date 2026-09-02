@@ -1,0 +1,56 @@
+{
+  "name": "outreach-rag",
+  "version": "0.1.0",
+  "description": "Pure-TypeScript building blocks for retrieval-augmented outreach: lead-aware prompt construction, multi-channel draft generation (email/SMS/social), web-presence gap inference, contact-form parsing, and config-injected auto-reply / escalation classifiers.",
+  "keywords": [
+    "outreach",
+    "rag",
+    "lead-generation",
+    "prompt-engineering",
+    "email",
+    "sms",
+    "anthropic",
+    "openai"
+  ],
+  "license": "MIT",
+  "author": "Onofre Jauregui",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/onofre-jauregui/outreach-rag.git"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm build"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
